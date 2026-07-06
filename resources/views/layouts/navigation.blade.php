@@ -2,6 +2,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-16">
             <div class="flex">
+<<<<<<< HEAD
                 <div class="shrink-0 flex items-center">
                     <a href="{{ route('dashboard') }}" class="flex items-center gap-2 text-decoration-none">
                         <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
@@ -9,6 +10,17 @@
                     </a>
                 </div>
  
+=======
+                <!-- Logo -->
+                <div class="shrink-0 flex items-center">
+                    <a href="{{ route('dashboard') }}">
+                        <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
+                        <span class="ml-2 text-xl font-bold text-gray-800">Perpustakaan</span>
+                    </a>
+                </div>
+ 
+                <!-- Navigation Links -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
                 <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
@@ -26,19 +38,33 @@
             </div>
  
             <div class="hidden sm:flex sm:items-center sm:ml-6">
+<<<<<<< HEAD
                 <form action="{{ route('search') }}" method="GET" class="flex items-center">
+=======
+                <form action="{{ route('search') }}" method="GET" class="d-flex">
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
                     <input
                         type="search"
                         name="q"
                         value="{{ request('q') }}"
                         class="form-control"
                         placeholder="Cari..."
+<<<<<<< HEAD
                         style="width:240px; height: 38px;"> <button class="btn btn-primary ms-2" type="submit" style="height: 38px;">
+=======
+                        style="width:260px;">
+
+                    <button class="btn btn-primary ms-2" type="submit">
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
                         <i class="bi bi-search"></i>
                     </button>
                 </form>
             </div>
 
+<<<<<<< HEAD
+=======
+            <!-- Settings Dropdown -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
             <div class="hidden sm:flex sm:items-center sm:ml-6">
                 <x-dropdown align="right" width="48">
                     <x-slot name="trigger">
@@ -58,6 +84,10 @@
                             {{ __('Profile') }}
                         </x-dropdown-link>
  
+<<<<<<< HEAD
+=======
+                        <!-- Authentication -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
                         <form method="POST" action="{{ route('logout') }}">
                             @csrf
  
@@ -71,6 +101,10 @@
                 </x-dropdown>
             </div>
  
+<<<<<<< HEAD
+=======
+            <!-- Hamburger -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
             <div class="-mr-2 flex items-center sm:hidden">
                 <button @click="open = ! open" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-gray-500 transition duration-150 ease-in-out">
                     <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
@@ -82,6 +116,10 @@
         </div>
     </div>
  
+<<<<<<< HEAD
+=======
+    <!-- Responsive Navigation Menu -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
     <div :class="{'block': open, 'hidden': ! open}" class="hidden sm:hidden">
         <div class="pt-2 pb-3 space-y-1">
             <x-responsive-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
@@ -98,6 +136,10 @@
             </x-responsive-nav-link>
         </div>
  
+<<<<<<< HEAD
+=======
+        <!-- Responsive Settings Options -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
         <div class="pt-4 pb-1 border-t border-gray-200">
             <div class="px-4">
                 <div class="font-medium text-base text-gray-800">{{ Auth::user()->name }}</div>
@@ -109,6 +151,10 @@
                     {{ __('Profile') }}
                 </x-responsive-nav-link>
  
+<<<<<<< HEAD
+=======
+                <!-- Authentication -->
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
  

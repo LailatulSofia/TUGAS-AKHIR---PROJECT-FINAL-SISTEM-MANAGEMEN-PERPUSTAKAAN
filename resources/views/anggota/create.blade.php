@@ -176,6 +176,7 @@
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
                         </div>
+<<<<<<< HEAD
                         <script>
                              // Initialize Flatpickr untuk tanggal daftar
                             flatpickr("#tanggal_daftar", {
@@ -203,6 +204,8 @@
                                 this.value = value;
                             });
                         </script>
+=======
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
                         
                         {{-- Status --}}
                         <div class="col-md-6 mb-3">
@@ -246,5 +249,34 @@
 @push('scripts')
 <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
 <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/id.js"></script>
+<<<<<<< HEAD
 
+=======
+<script>
+    // Initialize Flatpickr untuk tanggal lahir
+    flatpickr("#tanggal_lahir", {
+        dateFormat: "Y-m-d",
+        maxDate: "today",
+        locale: "id",
+        altInput: true,
+        altFormat: "d F Y",
+    });
+    
+    // Initialize Flatpickr untuk tanggal daftar
+    flatpickr("#tanggal_daftar", {
+        dateFormat: "Y-m-d",
+        maxDate: "today",
+        locale: "id",
+        altInput: true,
+        altFormat: "d F Y",
+        defaultDate: "today",
+    });
+    
+    // Auto format telepon (hapus karakter non-digit)
+    document.getElementById('telepon').addEventListener('input', function() {
+        let value = this.value.replace(/[^\d+]/g, '');
+        this.value = value;
+    });
+</script>
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
 @endpush

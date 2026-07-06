@@ -3,9 +3,14 @@
  
 @section('content')
 <div class="container-fluid py-4">
+<<<<<<< HEAD
     <div class="d-flex justify-content-between align-items-center mb-4">
     <h2 class="mb-0 d-flex align-items-center gap-2 text-dark fw-semibold">Dashboard</h2>
 </div>
+=======
+    <h2 class="mb-4">Dashboard Perpustakaan</h2>
+ 
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
     {{-- Statistics Cards --}}
     <div class="row g-3 mb-4">
         @foreach([

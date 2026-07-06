@@ -4,10 +4,17 @@
  
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-4">
+<<<<<<< HEAD
     <h2 class="mb-0 d-flex align-items-center gap-2 text-dark fw-semibold">
         <i class="bi bi-arrow-left-right text-primary"></i>
         Daftar Transaksi Peminjaman
     </h2>
+=======
+    <h1>
+        <i class="bi bi-arrow-left-right"></i>
+        Daftar Transaksi Peminjaman
+    </h1>
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
 
     <div class="d-flex gap-2">
         <a href="{{ route('laporan.index') }}" class="btn btn-success">

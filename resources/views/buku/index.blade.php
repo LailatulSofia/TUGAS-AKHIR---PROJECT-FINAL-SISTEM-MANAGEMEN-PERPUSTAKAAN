@@ -4,10 +4,17 @@
  
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-4">
+<<<<<<< HEAD
     <h2 class="mb-0 d-flex align-items-center gap-2 text-dark fw-semibold">
             <i class="bi bi-book text-primary"></i> 
             <span>Daftar Buku</span>
     </h2>
+=======
+    <h1>
+        <i class="bi bi-book"></i>
+        Daftar Buku
+    </h1>
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
 
     <div class="d-flex gap-2">
         <a href="{{ route('buku.export') }}" class="btn btn-success">

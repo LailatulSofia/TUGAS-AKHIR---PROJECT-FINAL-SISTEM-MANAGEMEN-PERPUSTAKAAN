@@ -4,10 +4,17 @@
  
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-4">
+<<<<<<< HEAD
     <h2 class="mb-0 d-flex align-items-center gap-2 text-dark fw-semibold">
         <i class="bi bi-people text-primary"></i>
         Daftar Anggota
     </h2>
+=======
+    <h1>
+        <i class="bi bi-people"></i>
+        Daftar Anggota
+    </h1>
+>>>>>>> 74bdbf33eefff560502804039fc8d807e41706a4
     <div class="d-flex gap-2">
         <a href="{{ route('anggota.export') }}" class="btn btn-success">
             <i class="bi bi-file-excel"></i> Export Excel
